@@ -38,6 +38,6 @@ Suppose someone signs in on a shared computer and later realizes they left it op
 
 ## Demo scope
 
-The public preview shows the company site and careers interface. The job list depends on a separate API and may be unavailable. The admin dashboard requires sign-in. You can explore the site without submitting a real resume.
+The public preview shows the company site and careers interface. The free backend pauses when idle, so job listings are available only while the server is running. The admin dashboard requires sign-in. You can explore the site without submitting a real resume.
 
 *Personal project · Source code is private.*
