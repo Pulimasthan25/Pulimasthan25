@@ -1,71 +1,43 @@
-<h1 align="center">
-  Hi there 👋 I'm Masthan Puli
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" height="30px">
-</h1>
+# Masthan Puli
+
+**Full stack developer at Accenture** · Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/masthanpuli/) · [Email](mailto:pulimasthan25@gmail.com)
+
+I build Angular applications, Node.js APIs and reporting tools on AWS. I like working on the parts of a product that cross the boundary between the interface and the server, from deciding who can read a resume to keeping a desktop app in sync with a dashboard.
 
 ## Featured projects
 
-| Project | What it does | Links |
-|---|---|---|
-| **Tech Vista** | Job board, applicant tracking, and admin dashboard built with Angular, Node.js, and PostgreSQL. | [Live demo](https://demo-techvista.vercel.app/) |
-| **Pulse** | Collaborative Kanban boards with drag-and-drop and role-based sharing. Built with Angular and Supabase. | [Live demo](https://demo-pulsetest.vercel.app/) |
-| **Employee Tracker** | Angular dashboard and Electron desktop agent for productivity reporting and attendance. | [Live demo](https://demo-et.vercel.app/) |
-| **Online Image Editor** | Browser-based image editing with filters and adjustments, built with HTML, CSS, and JavaScript. | [Source code](https://github.com/Pulimasthan25/Image-Editor-HCL) · [Live demo](https://pulimasthan25.github.io/Image-Editor-HCL/) |
+### [Tech Vista](https://github.com/Pulimasthan25/Pulimasthan25/blob/main/projects/tech-vista/README.md) · Hiring platform
 
----
+I built a job board and applicant dashboard with **Angular, Express and PostgreSQL**. Someone who can publish a vacancy doesn’t automatically get to read every resume. I separated those permissions and added a way for users to review and end sessions on other devices.
 
-### 👨‍💻 About Me
+[Follow an application through the system →](https://github.com/Pulimasthan25/Pulimasthan25/blob/main/projects/tech-vista/README.md) &nbsp; · &nbsp; [Preview the website](https://demo-techvista.vercel.app/)
 
-- 🏢 **Full-Stack Developer @ Accenture** — Building scalable web apps and cloud-integrated solutions
-- 🌐 Hands-on with **Angular**, **Node.js**, and cloud platforms — **AWS**, **GCP**, and **Azure**
-- ⚙️ Currently working on **[Tech Vista](https://demo-techvista.vercel.app/)** — a full-stack B2B platform with job board, applicant tracking & admin dashboard
-- 🌱 Currently exploring **System Design**, **Advanced Cloud Patterns**, and **Backend Architecture**
-- 🏆 Certified: **AWS Cloud Practitioner** | **GCP Associate Cloud Engineer**
-- 👀 Check out my **[Portfolio](https://masthan.netlify.app/)**
-- 📫 Reach me at: **pulimasthan25@gmail.com**
-- 🤝 Open to collaborating on **open-source projects** and **full-stack side projects**
+### [PulseTrack](https://github.com/Pulimasthan25/Pulimasthan25/blob/main/projects/pulsetrack/README.md) · Desktop time tracker
 
----
+I built an **Electron** client and a **Node.js** API that record shifts, activity and idle periods separately. PostgreSQL stores the time records. Socket.IO delivers live updates, and Docker Compose starts the API once its dependencies are ready.
 
-### 🛠️ Tech Stack
+[See how PulseTrack accounts for a break →](https://github.com/Pulimasthan25/Pulimasthan25/blob/main/projects/pulsetrack/README.md)
 
-**Frontend**
+## Selected work at Accenture
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+| Outcome | What I changed |
+| --- | --- |
+| About **10 hours saved each month** | Built an AWS Lambda pipeline that transforms Azure data for Power BI reporting through SharePoint. |
+| **2–4 seconds faster** page loads | Replaced two API calls with one conditional request. |
+| **15+ reusable components** | Built an Angular library shared across internal applications. |
 
-**Backend**
+I also work with TypeScript, RxJS, SQL, Python, API Gateway, CloudWatch and CI/CD pipelines. I hold the **AWS Certified Cloud Practitioner** and **Google Cloud Associate Cloud Engineer** certifications.
 
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+## Explore my public code
 
-**Cloud & DevOps**
+- [Gatherlane](https://github.com/Pulimasthan25/gatherlane-review) · Event registration with ticket limits, customizable forms and participant exports. [Video walkthrough](https://youtu.be/VwUIjYq48rA)
+- [Online Image Editor](https://github.com/Pulimasthan25/Image-Editor-HCL) · Browser-based filters and image adjustments in JavaScript. [Open the editor](https://pulimasthan25.github.io/Image-Editor-HCL/)
 
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+<details>
+<summary>More demos and earlier work</summary>
 
-**Tools**
+[Pulse](https://demo-pulsetest.vercel.app/) · Collaborative Kanban boards with Angular and Supabase  
+[Employee Tracker](https://demo-et.vercel.app/) · Attendance and reporting dashboard  
+[Earlier portfolio](https://masthan.netlify.app/) · Student projects and internship work
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pulimasthan25&theme=radical" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pulimasthan25&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pulimasthan25&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+</details>
